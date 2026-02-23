@@ -106,7 +106,7 @@ body {
 .card-question:hover{
     color: rgb(169, 35, 238);
     cursor: pointer;
-    transition all 0.7s ;
+    transition: all 0.7s ;
 }
 
 .answer{
