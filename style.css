@@ -103,10 +103,13 @@ body {
     margin-bottom: 5px;
 }
 
+.card-question:hover{
+    color: rgb(169, 35, 238);
+    cursor: pointer;
+}
+
 .answer{
     display: none;
-    color:hsl(292, 16%, 49%);
-    margin-bottom: 5px;
 }
 
 .active{
